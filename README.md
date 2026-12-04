@@ -1,12 +1,12 @@
 <div align="center">
 
   <h2>
-    Welcome to my profile
+    Hello!
   </h2>
 </div>
 
 <div align="center">
-  I'm Mikael, Computing and Electrical Engineering student at Tampere University who's specializing in digital design and embedded systems. My aim is to continiously learn and develop my skills as a systems and embedded programmer.
+  I'm Mikael, Computing Sciences graduate student at Tampere University who's specializing in embedded systems. Main interests are in embedded (linux) systems and graphics programming
 </div>
 
 <div align="center">
